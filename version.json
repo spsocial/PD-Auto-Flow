@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.30",
-  "releaseDate": "2026-11-30",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.30/PD-Auto-VIP-v4.9.30-protected.zip",
-  "changelog": "🩹 Gemini: Google ปิดโมเดล 2.5 Flash/Pro สำหรับคีย์ใหม่ → ตั้งค่าเริ่มต้นเป็น Gemini Flash (ล่าสุด) + สลับให้อัตโนมัติเมื่อโมเดลที่เลือกใช้ไม่ได้ (Storyboard/บทไม่เฟลแล้ว)",
+  "latest": "4.9.31",
+  "releaseDate": "2026-12-08",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.31/PD-Auto-VIP-v4.9.31-protected.zip",
+  "changelog": "✅ ปุ่มลบคลิปที่โพสแล้วทุกชุดทีเดียว · 🔑 ดึงสินค้า Showcase ตอนยังไม่ล็อกอิน TikTok บอกชัด + หน้า TikTok Studio ค้างรีโหลดให้เอง",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.31",
+      "date": "2026-12-08",
+      "changelog": "✅ ปุ่มลบคลิปที่โพสแล้วทุกชุดทีเดียว · 🔑 ดึงสินค้า Showcase ตอนยังไม่ล็อกอิน TikTok บอกชัด + หน้า TikTok Studio ค้างรีโหลดให้เอง",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.31/PD-Auto-VIP-v4.9.31-protected.zip"
+    },
     {
       "version": "4.9.30",
       "date": "2026-11-30",
