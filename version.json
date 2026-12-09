@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.31",
-  "releaseDate": "2026-12-08",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.31/PD-Auto-VIP-v4.9.31-protected.zip",
-  "changelog": "✅ ปุ่มลบคลิปที่โพสแล้วทุกชุดทีเดียว · 🔑 ดึงสินค้า Showcase ตอนยังไม่ล็อกอิน TikTok บอกชัด + หน้า TikTok Studio ค้างรีโหลดให้เอง",
+  "latest": "4.9.32",
+  "releaseDate": "2026-12-09",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.32/PD-Auto-VIP-v4.9.32-protected.zip",
+  "changelog": "🪦 แก้เจนวิดีโอ Express ไม่ได้ (Google ตอบ [5]) — Google ถอด Omni 1.1 Flash / Veo 3.1 Fast / Quality ออกจาก Flow แล้ว · บอทแปลงให้อัตโนมัติ: Omni Flash → Omni 1.2 Flash (ความยาวเท่าเดิม) · Veo Fast/Quality → Veo 3.1 Lite",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.32",
+      "date": "2026-12-09",
+      "changelog": "🪦 แก้เจนวิดีโอ Express ไม่ได้ (Google ตอบ [5]) — Google ถอด Omni 1.1 Flash / Veo 3.1 Fast / Quality ออกจาก Flow แล้ว · บอทแปลงให้อัตโนมัติ: Omni Flash → Omni 1.2 Flash (ความยาวเท่าเดิม) · Veo Fast/Quality → Veo 3.1 Lite",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.32/PD-Auto-VIP-v4.9.32-protected.zip"
+    },
     {
       "version": "4.9.31",
       "date": "2026-12-08",
