@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.34",
+  "latest": "4.9.35",
   "releaseDate": "2026-12-10",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.34/PD-Auto-VIP-v4.9.34-protected.zip",
-  "changelog": "🍌 ถ้าโมเดลภาพที่เลือกถูก Google ถอดออกจาก Flow (เช่น Nano Banana Pro ที่จะถูกถอด 22 ธ.ค.) บอทสลับไปใช้ Nano Banana 2.1 (0 เครดิต) ให้อัตโนมัติ งานไม่เฟล",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.35/PD-Auto-VIP-v4.9.35-protected.zip",
+  "changelog": "🍌 สร้างภาพไม่ผ่าน \"บัญชี Flow นี้ไม่มีสิทธิ์ใช้โมเดล/ฟีเจอร์นี้ (code 7)\" — บัญชีที่ไม่ใช่ Ultra ใช้ Nano Banana Pro ไม่ได้ ตอนนี้บอทสลับไปใช้ Nano Banana 2.1 ให้อัตโนมัติ งานไม่เฟล",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.35",
+      "date": "2026-12-10",
+      "changelog": "🍌 สร้างภาพไม่ผ่าน \"บัญชี Flow นี้ไม่มีสิทธิ์ใช้โมเดล/ฟีเจอร์นี้ (code 7)\" — บัญชีที่ไม่ใช่ Ultra ใช้ Nano Banana Pro ไม่ได้ ตอนนี้บอทสลับไปใช้ Nano Banana 2.1 ให้อัตโนมัติ งานไม่เฟล",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.35/PD-Auto-VIP-v4.9.35-protected.zip"
+    },
     {
       "version": "4.9.34",
       "date": "2026-12-10",
