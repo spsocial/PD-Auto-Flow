@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.32",
-  "releaseDate": "2026-12-09",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.32/PD-Auto-VIP-v4.9.32-protected.zip",
-  "changelog": "🪦 แก้เจนวิดีโอ Express ไม่ได้ (Google ตอบ [5]) — Google ถอด Omni 1.1 Flash / Veo 3.1 Fast / Quality ออกจาก Flow แล้ว · บอทแปลงให้อัตโนมัติ: Omni Flash → Omni 1.2 Flash (ความยาวเท่าเดิม) · Veo Fast/Quality → Veo 3.1 Lite",
+  "latest": "4.9.33",
+  "releaseDate": "2026-12-10",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.33/PD-Auto-VIP-v4.9.33-protected.zip",
+  "changelog": "🎬 อัปเดตโมเดล Flow ล่าสุด — ซ่อนโมเดลที่ Google ถอดแล้ว (Omni 1.1 Flash · Veo 3.1 Fast/Quality · Imagen 4) · โหมด Merge เลือกโมเดลภาพ Nano Banana 2.1 ตามเมนู Flow ใหม่ · ℹ️ Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำใช้ Nano Banana 2.1",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.33",
+      "date": "2026-12-10",
+      "changelog": "🎬 อัปเดตโมเดล Flow ล่าสุด — ซ่อนโมเดลที่ Google ถอดแล้ว (Omni 1.1 Flash · Veo 3.1 Fast/Quality · Imagen 4) · โหมด Merge เลือกโมเดลภาพ Nano Banana 2.1 ตามเมนู Flow ใหม่ · ℹ️ Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำใช้ Nano Banana 2.1",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.33/PD-Auto-VIP-v4.9.33-protected.zip"
+    },
     {
       "version": "4.9.32",
       "date": "2026-12-09",
