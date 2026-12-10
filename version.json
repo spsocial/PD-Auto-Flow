@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.33",
+  "latest": "4.9.34",
   "releaseDate": "2026-12-10",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.33/PD-Auto-VIP-v4.9.33-protected.zip",
-  "changelog": "🎬 อัปเดตโมเดล Flow ล่าสุด — ซ่อนโมเดลที่ Google ถอดแล้ว (Omni 1.1 Flash · Veo 3.1 Fast/Quality · Imagen 4) · โหมด Merge เลือกโมเดลภาพ Nano Banana 2.1 ตามเมนู Flow ใหม่ · ℹ️ Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำใช้ Nano Banana 2.1",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.34/PD-Auto-VIP-v4.9.34-protected.zip",
+  "changelog": "🍌 ถ้าโมเดลภาพที่เลือกถูก Google ถอดออกจาก Flow (เช่น Nano Banana Pro ที่จะถูกถอด 22 ธ.ค.) บอทสลับไปใช้ Nano Banana 2.1 (0 เครดิต) ให้อัตโนมัติ งานไม่เฟล",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.34",
+      "date": "2026-12-10",
+      "changelog": "🍌 ถ้าโมเดลภาพที่เลือกถูก Google ถอดออกจาก Flow (เช่น Nano Banana Pro ที่จะถูกถอด 22 ธ.ค.) บอทสลับไปใช้ Nano Banana 2.1 (0 เครดิต) ให้อัตโนมัติ งานไม่เฟล",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.34/PD-Auto-VIP-v4.9.34-protected.zip"
+    },
     {
       "version": "4.9.33",
       "date": "2026-12-10",
