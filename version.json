@@ -1,45 +1,15 @@
 {
-  "latest": "4.9.37",
+  "latest": "4.9.38",
   "releaseDate": "2026-12-14",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.37/PD-Auto-VIP-v4.9.37-protected.zip",
-  "changelog": "📐 โหมด Merge: Flow เปลี่ยนเมนูสัดส่วนของโหมดภาพ ทำให้ขึ้น 'ไม่เจอตัวเลือก สัดส่วน 9:16' และภาพออกผิดสัดส่วน → แก้แล้ว · 🧩 แนบรูปสินค้า/นางแบบไม่ครบ (แนบ 1/2 ใบ) ภาพไม่ตรงสินค้า → บอทรอรูปขึ้นและแนบซ้ำใบที่หลุด",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.38/PD-Auto-VIP-v4.9.38-protected.zip",
+  "changelog": "🚶 ตัวเลือกใหม่: ให้นางแบบขยับตัว/เดินรีวิวตลอดคลิป (โหมด Auto · หมวดสไตล์คลิป) — ลดโอกาสโดนข้อหาภาพนิ่ง",
   "required": false,
   "versions": [
     {
-      "version": "4.9.37",
+      "version": "4.9.38",
       "date": "2026-12-14",
-      "changelog": "📐 โหมด Merge: Flow เปลี่ยนเมนูสัดส่วนของโหมดภาพ ทำให้ขึ้น 'ไม่เจอตัวเลือก สัดส่วน 9:16' และภาพออกผิดสัดส่วน → แก้แล้ว · 🧩 แนบรูปสินค้า/นางแบบไม่ครบ (แนบ 1/2 ใบ) ภาพไม่ตรงสินค้า → บอทรอรูปขึ้นและแนบซ้ำใบที่หลุด",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.37/PD-Auto-VIP-v4.9.37-protected.zip"
-    },
-    {
-      "version": "4.9.36",
-      "date": "2026-12-11",
-      "changelog": "🤖 โหมด Merge: ถ้า Flow Agent เปิดขึ้นมาระหว่างทำงาน (หน้า Flow ขึ้นแชท Agent ให้กดอนุมัติเอง / ไม่เจอตัวเลือก 9:16 · 720p · 10 วิ) ตอนนี้บอทปิด Agent ให้เองทุกครั้งก่อนตั้งค่าและพิมพ์พรอมต์",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.36/PD-Auto-VIP-v4.9.36-protected.zip"
-    },
-    {
-      "version": "4.9.35",
-      "date": "2026-12-10",
-      "changelog": "🍌 สร้างภาพไม่ผ่าน \"บัญชี Flow นี้ไม่มีสิทธิ์ใช้โมเดล/ฟีเจอร์นี้ (code 7)\" — บัญชีที่ไม่ใช่ Ultra ใช้ Nano Banana Pro ไม่ได้ ตอนนี้บอทสลับไปใช้ Nano Banana 2.1 ให้อัตโนมัติ งานไม่เฟล",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.35/PD-Auto-VIP-v4.9.35-protected.zip"
-    },
-    {
-      "version": "4.9.34",
-      "date": "2026-12-10",
-      "changelog": "🍌 ถ้าโมเดลภาพที่เลือกถูก Google ถอดออกจาก Flow (เช่น Nano Banana Pro ที่จะถูกถอด 22 ธ.ค.) บอทสลับไปใช้ Nano Banana 2.1 (0 เครดิต) ให้อัตโนมัติ งานไม่เฟล",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.34/PD-Auto-VIP-v4.9.34-protected.zip"
-    },
-    {
-      "version": "4.9.33",
-      "date": "2026-12-10",
-      "changelog": "🎬 อัปเดตโมเดล Flow ล่าสุด — ซ่อนโมเดลที่ Google ถอดแล้ว (Omni 1.1 Flash · Veo 3.1 Fast/Quality · Imagen 4) · โหมด Merge เลือกโมเดลภาพ Nano Banana 2.1 ตามเมนู Flow ใหม่ · ℹ️ Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำใช้ Nano Banana 2.1",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.33/PD-Auto-VIP-v4.9.33-protected.zip"
-    },
-    {
-      "version": "4.9.32",
-      "date": "2026-12-09",
-      "changelog": "🪦 แก้เจนวิดีโอ Express ไม่ได้ (Google ตอบ [5]) — Google ถอด Omni 1.1 Flash / Veo 3.1 Fast / Quality ออกจาก Flow แล้ว · บอทแปลงให้อัตโนมัติ: Omni Flash → Omni 1.2 Flash (ความยาวเท่าเดิม) · Veo Fast/Quality → Veo 3.1 Lite",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.32/PD-Auto-VIP-v4.9.32-protected.zip"
+      "changelog": "🚶 ตัวเลือกใหม่: ให้นางแบบขยับตัว/เดินรีวิวตลอดคลิป (โหมด Auto · หมวดสไตล์คลิป) — ลดโอกาสโดนข้อหาภาพนิ่ง",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.38/PD-Auto-VIP-v4.9.38-protected.zip"
     },
     {
       "version": "4.9.31",
