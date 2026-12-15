@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.38",
-  "releaseDate": "2026-12-14",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.38/PD-Auto-VIP-v4.9.38-protected.zip",
-  "changelog": "🚶 ตัวเลือกใหม่: ให้นางแบบขยับตัว/เดินรีวิวตลอดคลิป (โหมด Auto · หมวดสไตล์คลิป) — ลดโอกาสโดนข้อหาภาพนิ่ง",
+  "latest": "4.9.39",
+  "releaseDate": "2026-12-15",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.39/PD-Auto-VIP-v4.9.39-protected.zip",
+  "changelog": "🩹 แก้เจนภาพไม่ได้ (\"ไม่พบ URL ภาพในผลลัพธ์\") หลัง Flow เปลี่ยนที่อยู่ลิงก์ภาพ — ภาพกลับมาขนาดเต็มตามปกติ",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.39",
+      "date": "2026-12-15",
+      "changelog": "🩹 แก้เจนภาพไม่ได้ (\"ไม่พบ URL ภาพในผลลัพธ์\") หลัง Flow เปลี่ยนที่อยู่ลิงก์ภาพ — ภาพกลับมาขนาดเต็มตามปกติ",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.39/PD-Auto-VIP-v4.9.39-protected.zip"
+    },
     {
       "version": "4.9.38",
       "date": "2026-12-14",
