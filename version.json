@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.41",
-  "releaseDate": "2026-12-15",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.41/PD-Auto-VIP-v4.9.41-protected.zip",
-  "changelog": "🩹 Merge บน Flow หน้าใหม่: สลับเป็นโหมดวิดีโอก่อนเลือก Ingredients (เดิม Flow สร้างรูปแทนคลิป แล้วรอวิดีโอจนหมดเวลา) + ปิดเมนูตั้งค่าให้สนิท (เดิมค้างเปิด ทำให้อัปรูปอ้างอิงไม่ติด)",
+  "latest": "4.9.42",
+  "releaseDate": "2026-12-16",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.42/PD-Auto-VIP-v4.9.42-protected.zip",
+  "changelog": "🆕 Merge รองรับหน้า Flow ใหม่ (กล่องพิมพ์ของ Agent) — เลือกเจนตรง /image /video ให้เอง · แก้ \"Flow Agent ยังเปิดอยู่\"/\"เมนูตั้งค่าไม่เปิด\" · บัญชีไม่มีรุ่นฟรีแจ้งชัด",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.42",
+      "date": "2026-12-16",
+      "changelog": "🆕 Merge รองรับหน้า Flow ใหม่ (กล่องพิมพ์ของ Agent) — เลือกเจนตรง /image /video ให้เอง · แก้ \"Flow Agent ยังเปิดอยู่\"/\"เมนูตั้งค่าไม่เปิด\" · บัญชีไม่มีรุ่นฟรีแจ้งชัด",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.42/PD-Auto-VIP-v4.9.42-protected.zip"
+    },
     {
       "version": "4.9.41",
       "date": "2026-12-15",
