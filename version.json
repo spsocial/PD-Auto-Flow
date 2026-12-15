@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.39",
+  "latest": "4.9.40",
   "releaseDate": "2026-12-15",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.39/PD-Auto-VIP-v4.9.39-protected.zip",
-  "changelog": "🩹 แก้เจนภาพไม่ได้ (\"ไม่พบ URL ภาพในผลลัพธ์\") หลัง Flow เปลี่ยนที่อยู่ลิงก์ภาพ — ภาพกลับมาขนาดเต็มตามปกติ",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.40/PD-Auto-VIP-v4.9.40-protected.zip",
+  "changelog": "🗂️ Merge รองรับหน้า Flow ใหม่: Flow บางบัญชีเปิด Agent เป็นแผงด้านขวา ทำให้ตั้งค่าไม่ติด (สัดส่วน 9:16 ไม่ติด · หาโมเดลภาพไม่เจอ) → บอทปิดแผง+ปิด Agent ให้อัตโนมัติก่อนตั้งค่า",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.40",
+      "date": "2026-12-15",
+      "changelog": "🗂️ Merge รองรับหน้า Flow ใหม่: Flow บางบัญชีเปิด Agent เป็นแผงด้านขวา ทำให้ตั้งค่าไม่ติด (สัดส่วน 9:16 ไม่ติด · หาโมเดลภาพไม่เจอ) → บอทปิดแผง+ปิด Agent ให้อัตโนมัติก่อนตั้งค่า",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.40/PD-Auto-VIP-v4.9.40-protected.zip"
+    },
     {
       "version": "4.9.39",
       "date": "2026-12-15",
