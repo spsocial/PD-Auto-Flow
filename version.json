@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.42",
+  "latest": "4.9.43",
   "releaseDate": "2026-12-16",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.42/PD-Auto-VIP-v4.9.42-protected.zip",
-  "changelog": "🆕 Merge รองรับหน้า Flow ใหม่ (กล่องพิมพ์ของ Agent) — เลือกเจนตรง /image /video ให้เอง · แก้ \"Flow Agent ยังเปิดอยู่\"/\"เมนูตั้งค่าไม่เปิด\" · บัญชีไม่มีรุ่นฟรีแจ้งชัด",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.43/PD-Auto-VIP-v4.9.43-protected.zip",
+  "changelog": "🩹 Merge 'รอภาพไม่ขึ้นภายในเวลา' เมื่อบัญชีไม่มีโมเดลภาพที่เลือก (เช่น Nano Banana Pro) — เมนูไม่ค้างแล้ว + ใช้ Nano Banana 3 แทนอัตโนมัติ",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.43",
+      "date": "2026-12-16",
+      "changelog": "🩹 Merge 'รอภาพไม่ขึ้นภายในเวลา' เมื่อบัญชีไม่มีโมเดลภาพที่เลือก (เช่น Nano Banana Pro) — เมนูไม่ค้างแล้ว + ใช้ Nano Banana 3 แทนอัตโนมัติ",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.43/PD-Auto-VIP-v4.9.43-protected.zip"
+    },
     {
       "version": "4.9.42",
       "date": "2026-12-16",
