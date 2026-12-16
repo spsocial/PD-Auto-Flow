@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.44",
-  "releaseDate": "2026-12-16",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.44/PD-Auto-VIP-v4.9.44-protected.zip",
-  "changelog": "🩹 แก้โพสต์/ตั้งเวลา TikTok ไม่ไป: บอทไปเปิดสวิตช์ 'เผยแพร่เนื้อหาโพสต์' แทน 'เนื้อหาที่สร้างโดย AI' (หน้า TikTok ภาษาไทย) ทำให้ TikTok บังคับเลือกแบรนด์ก่อน",
+  "latest": "4.9.45",
+  "releaseDate": "2026-12-17",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.45/PD-Auto-VIP-v4.9.45-protected.zip",
+  "changelog": "🩹 Merge ค้าง 'ไม่เจอปุ่มเมนูบนการ์ด' บนโปรเจ็ค Flow หน้าแชทใหม่ (การ์ดไม่มีปุ่ม ⋮ แล้ว) — ตอนนี้เปิดเมนู Animate/ดาวน์โหลดด้วยคลิกขวาแทนให้อัตโนมัติ",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.45",
+      "date": "2026-12-17",
+      "changelog": "🩹 Merge ค้าง 'ไม่เจอปุ่มเมนูบนการ์ด' บนโปรเจ็ค Flow หน้าแชทใหม่ (การ์ดไม่มีปุ่ม ⋮ แล้ว) — ตอนนี้เปิดเมนู Animate/ดาวน์โหลดด้วยคลิกขวาแทนให้อัตโนมัติ",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.45/PD-Auto-VIP-v4.9.45-protected.zip"
+    },
     {
       "version": "4.9.44",
       "date": "2026-12-16",
