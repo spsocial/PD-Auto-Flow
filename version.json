@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.43",
+  "latest": "4.9.44",
   "releaseDate": "2026-12-16",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.43/PD-Auto-VIP-v4.9.43-protected.zip",
-  "changelog": "🩹 Merge 'รอภาพไม่ขึ้นภายในเวลา' เมื่อบัญชีไม่มีโมเดลภาพที่เลือก (เช่น Nano Banana Pro) — เมนูไม่ค้างแล้ว + ใช้ Nano Banana 3 แทนอัตโนมัติ",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.44/PD-Auto-VIP-v4.9.44-protected.zip",
+  "changelog": "🩹 แก้โพสต์/ตั้งเวลา TikTok ไม่ไป: บอทไปเปิดสวิตช์ 'เผยแพร่เนื้อหาโพสต์' แทน 'เนื้อหาที่สร้างโดย AI' (หน้า TikTok ภาษาไทย) ทำให้ TikTok บังคับเลือกแบรนด์ก่อน",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.44",
+      "date": "2026-12-16",
+      "changelog": "🩹 แก้โพสต์/ตั้งเวลา TikTok ไม่ไป: บอทไปเปิดสวิตช์ 'เผยแพร่เนื้อหาโพสต์' แทน 'เนื้อหาที่สร้างโดย AI' (หน้า TikTok ภาษาไทย) ทำให้ TikTok บังคับเลือกแบรนด์ก่อน",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.44/PD-Auto-VIP-v4.9.44-protected.zip"
+    },
     {
       "version": "4.9.43",
       "date": "2026-12-16",
