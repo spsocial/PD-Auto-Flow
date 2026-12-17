@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.46",
+  "latest": "4.9.47",
   "releaseDate": "2026-12-17",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.46/PD-Auto-VIP-v4.9.46-protected.zip",
-  "changelog": "⛔ บัญชี Flow ที่ไม่มีโมเดลที่เลือก (code 7 · เช่น โมเดลฟรี Veo Lite มีเฉพาะ Google AI Pro/Ultra) — โหมด Express หยุดทันทีพร้อมบอกสาเหตุ ไม่ลองซ้ำให้เสียเวลา",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.47/PD-Auto-VIP-v4.9.47-protected.zip",
+  "changelog": "🍌 เพิ่มโมเดลภาพ Nano Banana 3 (ตัวใหม่ล่าสุดของ Google) — เลือกได้ทั้ง Express และ Merge · Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำสลับมาใช้ Nano Banana 3",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.47",
+      "date": "2026-12-17",
+      "changelog": "🍌 เพิ่มโมเดลภาพ Nano Banana 3 (ตัวใหม่ล่าสุดของ Google) — เลือกได้ทั้ง Express และ Merge · Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำสลับมาใช้ Nano Banana 3",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.47/PD-Auto-VIP-v4.9.47-protected.zip"
+    },
     {
       "version": "4.9.46",
       "date": "2026-12-17",
