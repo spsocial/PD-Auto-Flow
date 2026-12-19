@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.47",
-  "releaseDate": "2026-12-17",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.47/PD-Auto-VIP-v4.9.47-protected.zip",
-  "changelog": "🍌 เพิ่มโมเดลภาพ Nano Banana 3 (ตัวใหม่ล่าสุดของ Google) — เลือกได้ทั้ง Express และ Merge · Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำสลับมาใช้ Nano Banana 3",
+  "latest": "4.9.48",
+  "releaseDate": "2026-12-19",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.48/PD-Auto-VIP-v4.9.48-protected.zip",
+  "changelog": "🩹 แก้โหมด Merge เจนไม่ได้ \"ไม่เจอปุ่มเจน\" — Flow เปลี่ยนหน้าโปรเจ็คเป็นหน้าคลังสื่อ บอทพาเข้าหน้าที่มีกล่องพิมพ์+ปุ่มเจนให้เอง",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.48",
+      "date": "2026-12-19",
+      "changelog": "🩹 แก้โหมด Merge เจนไม่ได้ \"ไม่เจอปุ่มเจน\" — Flow เปลี่ยนหน้าโปรเจ็คเป็นหน้าคลังสื่อ บอทพาเข้าหน้าที่มีกล่องพิมพ์+ปุ่มเจนให้เอง",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.48/PD-Auto-VIP-v4.9.48-protected.zip"
+    },
     {
       "version": "4.9.47",
       "date": "2026-12-17",
