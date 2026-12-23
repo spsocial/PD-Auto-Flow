@@ -1,10 +1,16 @@
 {
-  "latest": "4.9.50",
-  "releaseDate": "2026-12-23",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.50/PD-Auto-VIP-v4.9.50-protected.zip",
-  "changelog": "🍌 แก้สร้างภาพเฟลทุกรอบ \"Flow ปฏิเสธคำสั่ง · code 3\" เมื่อเลือก Nano Banana Pro — Google ถอดโมเดลนี้แล้ว · ตอนนี้สลับไป Nano Banana 2.1 ให้อัตโนมัติ",
+  "latest": "4.9.51",
+  "releaseDate": "2026-12-24",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.51/PD-Auto-VIP-v4.9.51-protected.zip",
+  "changelog": "🤖 แก้บางคลิปโพสต์ TikTok แล้วไม่ติดป้าย \"เนื้อหาที่สร้างโดย AI\" (โดน TikTok แจ้ง \"เนื้อหา AI ที่ไม่ได้ติดป้าย\") — ตอนนี้หาสวิตช์ซ้ำ 3 รอบ + ตรวจว่าเปิดติดจริง + เช็คซ้ำก่อนกดโพสต์",
   "required": false,
   "versions": [
+    {
+      "version": "4.9.51",
+      "date": "2026-12-24",
+      "changelog": "🤖 แก้บางคลิปโพสต์ TikTok แล้วไม่ติดป้าย \"เนื้อหาที่สร้างโดย AI\" (โดน TikTok แจ้ง \"เนื้อหา AI ที่ไม่ได้ติดป้าย\") — ตอนนี้หาสวิตช์ซ้ำ 3 รอบ + ตรวจว่าเปิดติดจริง + เช็คซ้ำก่อนกดโพสต์",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.51/PD-Auto-VIP-v4.9.51-protected.zip"
+    },
     {
       "version": "4.9.50",
       "date": "2026-12-23",
