@@ -1,8 +1,8 @@
 {
-  "latest": "4.9.52",
-  "releaseDate": "2026-12-24",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.52/PD-Auto-VIP-v4.9.52-protected.zip",
-  "changelog": "🩺 Flow: ถ้าขึ้น \"ไม่พบ token SNlM0e\" ตอนนี้ข้อความจะบอกว่าหน้าต่าง Flow ค้างหน้าไหน และเตือนเมื่อโปรไฟล์โครมนั้นยังไม่ได้ล็อกอิน Google (Flow ที่ไม่ล็อกอินจะเด้งไปหน้าแนะนำ ทำให้เจนไม่ได้)",
+  "latest": "4.9.53",
+  "releaseDate": "2026-12-25",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.53/PD-Auto-VIP-v4.9.53-protected.zip",
+  "changelog": "💬 แคปชั่น TikTok ที่ AI คิดให้ ปิดท้ายด้วยคำถามสั้นๆ ชวนคนดูพิมพ์ตอบในคอมเมนต์ (คิดใหม่ให้เข้ากับสินค้า/เรื่องทุกครั้ง) — ช่วยเพิ่มการโต้ตอบ ลดโอกาสโดน TikTok มองว่าเป็นเนื้อหาที่ไม่มีการโต้ตอบ",
   "required": false,
   "versions": [
     {
