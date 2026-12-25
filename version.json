@@ -1,8 +1,8 @@
 {
-  "latest": "4.9.53",
+  "latest": "4.9.54",
   "releaseDate": "2026-12-25",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.53/PD-Auto-VIP-v4.9.53-protected.zip",
-  "changelog": "💬 แคปชั่น TikTok ที่ AI คิดให้ ปิดท้ายด้วยคำถามสั้นๆ ชวนคนดูพิมพ์ตอบในคอมเมนต์ (คิดใหม่ให้เข้ากับสินค้า/เรื่องทุกครั้ง) — ช่วยเพิ่มการโต้ตอบ ลดโอกาสโดน TikTok มองว่าเป็นเนื้อหาที่ไม่มีการโต้ตอบ",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Flow/releases/download/v4.9.54/PD-Auto-VIP-v4.9.54-protected.zip",
+  "changelog": "🧒 เจนวิดีโอสินค้าเด็กแล้วเฟล — Google บล็อกภาพที่มีเด็ก (PUBLIC_ERROR_MINOR) · ตอนนี้หยุดทันทีไม่ลองซ้ำเสียเวลา + บอกสาเหตุจริงและวิธีเลี่ยง",
   "required": false,
   "versions": [
     {
